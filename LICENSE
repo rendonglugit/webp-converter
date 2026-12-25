@@ -24,4 +24,4 @@ SOFTWARE.
 
 This project bundles third-party components under their own licenses.
 See the NOTICE file for details (libwebp — BSD-3-Clause, Google Inc.;
-@jsquash/webp — Apache-2.0, Jamie Sinclair).
+@jsquash/webp — Apache-2.0, Jamie Sinclair; image-q — MIT, Igor Bezkrovnyi).
